@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f2f7ff;
+    color: #26354a;
+    transition: opacity 2s;
+}
+
+header {
+    text-align: center;
+    padding: 40px 10px;
+}
+
+header h1 {
+    color: #5b9db5;
+    font-size: 36px;
+}
+
+header p {
+    color: #647b91;
+}
+
+main {
+    max-width: 850px;
+    margin: auto;
+}
+
+.card,
+.record {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.card a,
+a {
+    color: #438ba8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.record {
+    cursor: pointer;
+}
+
+.content,
+.info {
+    display: none;
+    padding-top: 10px;
+}
+
+.locked {
+    color: #888;
+    cursor: not-allowed;
+}
+
+.star {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #5b9db5;
+    color: white;
+    cursor: pointer;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
+
+.secret-page {
+    background: #080808;
+    color: #00ff88;
+    text-align: center;
+}
+
+.secret-page h1 {
+    color: #00ff88;
+}
+
+.secret-page main {
+    margin-top: 100px;
+}
+
+.secret-page a {
+    display: block;
+    margin-top: 30px;
+    color: #00ff88;
+}
+
+#result {
+    margin-top: 20px;
+}
