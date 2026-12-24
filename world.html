@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>인물 정보</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>인물 정보</h1>
+        <p>등록된 인물들의 정보</p>
+    </header>
+
+    <main>
+        <div class="record" onclick="toggleInfo(this)">
+            <h3>제푼</h3>
+            <div class="info" style="display:none;">
+                <p>소속: 제국</p>
+                <p>직책: 제국제 총관리자</p>
+                <p>상태: 생존</p>
+                <p>제국제 총관리자로 기록된 인물.</p>
+            </div>
+        </div>
+
+        <div class="record" onclick="toggleInfo(this)">
+            <h3>시호</h3>
+            <div class="info" style="display:none;">
+                <p>소속: 제1부대</p>
+                <p>직책: 정보 수집원</p>
+                <p>상태: 생존</p>
+                <p>제1부대 소속 정보 수집원.</p>
+            </div>
+        </div>
+
+        <div class="record" onclick="toggleInfo(this)">
+            <h3>이안</h3>
+            <div class="info" style="display:none;">
+                <p>소속: 숲</p>
+                <p>직책: 숲의 수호자</p>
+                <p>상태: 생존</p>
+                <p>숲을 지키는 수호자로 기록된 인물.</p>
+            </div>
+        </div>
+
+        <div class="record" onclick="toggleInfo(this)">
+            <h3>에델</h3>
+            <div class="info" style="display:none;">
+                <p>소속: 제1부대</p>
+                <p>직책: 정보 수집원</p>
+                <p>상태: 생존</p>
+                <p>제1부대 소속 정보 수집원.</p>
+            </div>
+        </div>
+
+        <a href="world.html">세계관으로 돌아가기</a>
+    </main>
+
+    <script>
+        function toggleInfo(element) {
+            const info = element.querySelector(".info");
+            info.style.display =
+                info.style.display === "block" ? "none" : "block";
+        }
+    </script>
+</body>
+</html>
