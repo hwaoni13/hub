@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>기록보관소</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>기록보관소</h1>
+        <p>크루일의 기록을 보관하는 장소</p>
+    </header>
+
+    <main>
+        <div class="record" onclick="toggleRecord(this)">
+            <h3>RECORD-001 | 제군력의 시작</h3>
+            <div class="content">
+                제군력 1년, 첫 번째 기록이 생성되었습니다.
+            </div>
+        </div>
+
+        <div class="record" onclick="toggleRecord(this)">
+            <h3>RECORD-002 | 관측 대상 확인</h3>
+            <div class="content">
+                관측 대상 "제푼"이 최초로 확인되었습니다.
+            </div>
+        </div>
+
+        <div class="record" onclick="toggleRecord(this)">
+            <h3>RECORD-003 | 새로운 인물</h3>
+            <div class="content">
+                시호와 이안의 기록이 추가되었습니다.
+            </div>
+        </div>
+
+        <div class="record" onclick="toggleRecord(this)">
+            <h3>RECORD-004 | 제1부대</h3>
+            <div class="content">
+                제1부대가 확인되었습니다. 에델과 시호는 제1부대 소속 정보 수집원으로 기록됩니다.
+            </div>
+        </div>
+
+        <div class="record" onclick="toggleRecord(this)">
+            <h3>RECORD-005 | 숲의 수호자</h3>
+            <div class="content">
+                관측 대상 "이안"은 숲의 수호자로 분류되었습니다.
+            </div>
+        </div>
+
+        <div class="record" onclick="toggleRecord(this)">
+            <h3>RECORD-006 | 제국제</h3>
+            <div class="content">
+                관측 대상 "제푼"은 제국제 총관리자로 기록되었습니다.
+            </div>
+        </div>
+
+        <div class="record locked">
+            <h3>████████</h3>
+        </div>
+
+        <div class="record locked">
+            <h3>???</h3>
+        </div>
+
+        <a href="index.html">메인으로 돌아가기</a>
+    </main>
+
+    <script>
+        function toggleRecord(element) {
+            const content = element.querySelector(".content");
+            if (content) {
+                content.style.display =
+                    content.style.display === "block" ? "none" : "block";
+            }
+        }
+    </script>
+</body>
+</html>
